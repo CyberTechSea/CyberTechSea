@@ -351,7 +351,9 @@ A tribute to where the machines came from, by someone who still owns them.
 
 ### 🧪 Latest Zenodo releases
 
-_Live list unavailable at build time — see all releases under [ORCID 0000-0002-7975-2947](https://orcid.org/0000-0002-7975-2947)_
+- **[BISSO: verifiable visual consistency checking of administrative files, tenders and manuscripts](https://doi.org/10.5281/zenodo.24691749)** — v0.15.1 · 2026-11-30 · `10.5281/zenodo.24691749`
+- **[Archivio — un ecosistema aperto per catalogare e mettere in dialogo collezioni scientifiche e patrimonio librario digitalizzato](https://doi.org/10.5281/zenodo.23452222)** — v1.1.0 · 2026-10-18 · `10.5281/zenodo.23452222`
+- **[BOLD–INSDC record-level overlap by taxonomic class (BOLD Public Data Package 30-Jun-2026)](https://doi.org/10.5281/zenodo.22181406)** — v– · 2026-08-30 · `10.5281/zenodo.22181406`
 
 
 ### 📊 GitHub at a glance
@@ -361,7 +363,7 @@ _Live list unavailable at build time — see all releases under [ORCID 0000-0002
 
 
 
-<sub>🔄 Dynamic block last refreshed: 2026-12-03 03:47 UTC</sub>
+<sub>🔄 Dynamic block last refreshed: 2026-12-04 05:11 UTC</sub>
 
 <!-- END_DYNAMIC_BLOCK -->
 
