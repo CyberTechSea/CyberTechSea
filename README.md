@@ -351,9 +351,9 @@ A tribute to where the machines came from, by someone who still owns them.
 
 ### 🧪 Latest Zenodo releases
 
+- **[BOLDprovenance: census and independent verification of BOLD–INSDC overlap](https://doi.org/10.5281/zenodo.24845989)** — v2.0.0 · 2026-12-04 · `10.5281/zenodo.24845989`
+- **[BOLD–INSDC overlap: record-level census, accession-level verification and taxonomic-assignment outputs (BOLD Public Data Package 30-Jun-2026)](https://doi.org/10.5281/zenodo.24844512)** — v2.0.0 · 2026-12-04 · `10.5281/zenodo.24844512`
 - **[BISSO: verifiable visual consistency checking of administrative files, tenders and manuscripts](https://doi.org/10.5281/zenodo.24691749)** — v0.15.1 · 2026-11-30 · `10.5281/zenodo.24691749`
-- **[Archivio — un ecosistema aperto per catalogare e mettere in dialogo collezioni scientifiche e patrimonio librario digitalizzato](https://doi.org/10.5281/zenodo.23452222)** — v1.1.0 · 2026-10-18 · `10.5281/zenodo.23452222`
-- **[BOLD–INSDC record-level overlap by taxonomic class (BOLD Public Data Package 30-Jun-2026)](https://doi.org/10.5281/zenodo.22181406)** — v– · 2026-08-30 · `10.5281/zenodo.22181406`
 
 
 ### 📊 GitHub at a glance
@@ -363,7 +363,7 @@ A tribute to where the machines came from, by someone who still owns them.
 
 
 
-<sub>🔄 Dynamic block last refreshed: 2026-12-04 05:11 UTC</sub>
+<sub>🔄 Dynamic block last refreshed: 2026-12-05 13:18 UTC</sub>
 
 <!-- END_DYNAMIC_BLOCK -->
 
