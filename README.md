@@ -346,7 +346,7 @@ A tribute to where the machines came from, by someone who still owns them.
 
 ### 📺 Latest from YouTube — [@CyberTechSea](https://youtube.com/@cybertechsea)
 
-<table><tr><td align='center' width='33%'><a href='https://www.youtube.com/watch?v=gXB8wNPpUfY'><img src='https://i4.ytimg.com/vi/gXB8wNPpUfY/hqdefault.jpg' width='220' alt='La Notte dei Ricercatori 2024 - Ischia'/></a><br/><sub><b>La Notte dei Ricercatori 2024 - Ischia</b><br/><i>2025-09-08</i></sub></td><td align='center' width='33%'><a href='https://www.youtube.com/watch?v=rVHkei8hSEM'><img src='https://i3.ytimg.com/vi/rVHkei8hSEM/hqdefault.jpg' width='220' alt='Unboxing Lotto Repro Giochi per Amiga'/></a><br/><sub><b>Unboxing Lotto Repro Giochi per Amiga</b><br/><i>2025-09-05</i></sub></td></tr></table>
+<table><tr><td align='center' width='33%'><a href='https://www.youtube.com/watch?v=jQUIY1dck74'><img src='https://i3.ytimg.com/vi/jQUIY1dck74/hqdefault.jpg' width='220' alt='Protocollo Medusa'/></a><br/><sub><b>Protocollo Medusa</b><br/><i>2026-12-11</i></sub></td><td align='center' width='33%'><a href='https://www.youtube.com/watch?v=x0-EkJcnZko'><img src='https://i1.ytimg.com/vi/x0-EkJcnZko/hqdefault.jpg' width='220' alt='Protocol Medusa'/></a><br/><sub><b>Protocol Medusa</b><br/><i>2026-12-11</i></sub></td><td align='center' width='33%'><a href='https://www.youtube.com/watch?v=gXB8wNPpUfY'><img src='https://i4.ytimg.com/vi/gXB8wNPpUfY/hqdefault.jpg' width='220' alt='La Notte dei Ricercatori 2024 - Ischia'/></a><br/><sub><b>La Notte dei Ricercatori 2024 - Ischia</b><br/><i>2025-09-08</i></sub></td></tr></table>
 
 
 ### 🧪 Latest Zenodo releases
@@ -363,7 +363,7 @@ A tribute to where the machines came from, by someone who still owns them.
 
 
 
-<sub>🔄 Dynamic block last refreshed: 2026-12-11 20:49 UTC</sub>
+<sub>🔄 Dynamic block last refreshed: 2026-12-12 19:37 UTC</sub>
 
 <!-- END_DYNAMIC_BLOCK -->
 
